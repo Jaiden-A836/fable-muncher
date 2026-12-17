@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Fable Muncher",
+    "slug": "fable-muncher",
+    "genre": "maze",
+    "seed": 499394780,
+    "os_target": "linux",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "ambushers",
+        "name": "Ambushers",
+        "desc": "Ghosts that try to cut you off"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "step_by_step",
+        "name": "Step by Step",
+        "desc": "One cell for each key press"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "dot_clear",
+        "name": "Dot Clear",
+        "desc": "Eat every dot to reach the next maze",
+        "extra": {
+          "controls": "Arrow keys or W A S D to steer. Your hero keeps moving until it hits a wall.",
+          "intro": "Eat every dot and keep away from the ghosts. You have three lives."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "neon",
+        "name": "Neon Glow",
+        "desc": "Glowing vector shapes on a dark board",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "frame": "solid",
+          "radius": "10px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "cyber_mint",
+        "name": "Cyber Mint",
+        "desc": "Mint green on deep green, soft triangle-wave sound",
+        "extra": {
+          "accent": "#00FFAA",
+          "bg": "#081C15",
+          "danger": "#FF4D6D",
+          "root": "130.81",
+          "scale": "0, 2, 4, 7, 9",
+          "tempo": "124",
+          "text": "#D8FFF1",
+          "wave": "Triangle"
+        }
+      }
+    },
+    "params": {
+      "hazards": 2,
+      "height": 12,
+      "hue_shift": 9,
+      "targets": 4,
+      "tick_ms": 121,
+      "tone_shift": 3,
+      "turn_limit": 634,
+      "width": 22
+    },
+    "description": "Fable Muncher is a maze chase with Step by Step movement, Ambushers as hazards and Dot Clear rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "df32ceec5679c0f9e9511a6efcda78cd63e793265d6a9fd040f5a5f0218616f6",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
